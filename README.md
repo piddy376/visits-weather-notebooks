@@ -20,6 +20,7 @@ Each folder has its own page with every notebook, its QR code and a preview.
 | [`unicef/`](unicef/) | UNICEF: the places UNICEF works | 6 | IFS 9 km, IFS ENS, AIFS ENS, SEAS5, ERA5, ERA5-Land, CAMS |
 | [`hungary/`](hungary/) 🇭🇺 | ECMWF liaison visit to Hungary, 2026 | 1 | IFS 9 km |
 | [`bulgaria/`](bulgaria/) 🇧🇬 | ECMWF liaison visit to Bulgaria, 2026 | 1 | IFS 9 km |
+| [`wcfc2026/`](wcfc2026/) | Floods and AI, Weather & Climate Forecast Conference, Tokyo, December 2026 | 4 | IFS 9 km, AIFS, AIFS ENS, GloFAS |
 
 **Open data, no account:** ECMWF open data (IFS, AIFS, the wave model, the ensembles), HNMS stations on data.gov.gr,
 DWD open data. **Copernicus, free key:** ERA5, ERA5-Land, SEAS5 (C3S) and CAMS; each of these notebooks explains how
